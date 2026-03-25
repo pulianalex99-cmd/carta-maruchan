@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Cumple Mariuxi 🎂</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(180deg, #89d7ff, #dff5ff, #ffffff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      overflow: hidden;
+    }
+
+    .floating {
+      position: absolute;
+      font-size: 28px;
+      animation: float 6s infinite ease-in-out;
+      opacity: 0.85;
+    }
+
+    .f1 { top: 8%; left: 10%; animation-delay: 0s; }
+    .f2 { top: 14%; right: 12%; animation-delay: 1s; }
+    .f3 { bottom: 12%; left: 8%; animation-delay: 2s; }
+    .f4 { bottom: 10%; right: 10%; animation-delay: 3s; }
+    .f5 { top: 48%; left: 5%; animation-delay: 4s; }
+    .f6 { top: 50%; right: 6%; animation-delay: 2.5s; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+    }
+
+    .card {
+      width: 100%;
+      max-width: 720px;
+      background: rgba(255,255,255,0.96);
+      border-radius: 28px;
+      padding: 35px 28px;
+      box-shadow: 0 16px 35px rgba(0,0,0,0.12);
+      position: relative;
+      text-align: center;
+      border: 4px solid #48bff4;
+    }
+
+    .doraemon-circle {
+      width: 130px;
+      height: 130px;
+      margin: 0 auto 18px;
+      border-radius: 50%;
+      background: #22afea;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 62px;
+      box-shadow: 0 8px 20px rgba(36,174,233,0.35);
+    }
+
+    h1 {
+      color: #1097d6;
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #555;
+      font-size: 1rem;
+      margin-bottom: 24px;
+    }
+
+    .message {
+      text-align: left;
+      background: #f4fbff;
+      border: 2px dashed #86d7ff;
+      border-radius: 20px;
+      padding: 24px;
+      color: #333;
+      font-size: 1.05rem;
+      line-height: 1.8;
+      box-shadow: inset 0 0 12px rgba(134,215,255,0.18);
+    }
+
+    .highlight {
+      color: #0d8bc2;
+      font-weight: bold;
+    }
+
+    .mini-boxes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .box {
+      background: #eaf9ff;
+      border-radius: 16px;
+      padding: 14px 10px;
+      font-size: 0.95rem;
+      color: #156f9a;
+      border: 2px solid #b7ebff;
+    }
+
+    .footer {
+      margin-top: 24px;
+      color: #666;
+      font-size: 0.95rem;
+    }
+
+    .btn {
+      margin-top: 22px;
+      background: #19a9eb;
+      color: white;
+      border: none;
+      padding: 14px 22px;
+      border-radius: 999px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.25s ease;
+      box-shadow: 0 8px 18px rgba(25,169,235,0.25);
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      background: #0f9cdd;
+    }
+
+    .secret {
+      margin-top: 18px;
+      display: none;
+      background: #fff7cc;
+      color: #7a6300;
+      padding: 14px;
+      border-radius: 14px;
+      border: 2px solid #ffe37a;
+      animation: appear 0.4s ease;
+    }
+
+    @keyframes appear {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .stamp {
+      margin-top: 18px;
+      font-size: 0.92rem;
+      color: #4c89a6;
+      background: #eef9ff;
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 999px;
+      border: 2px solid #c6eeff;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.8rem;
+      }
+
+      .message {
+        font-size: 0.98rem;
+      }
+
+      .card {
+        padding: 28px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="floating f1">🔔</div>
+  <div class="floating f2">🐱</div>
+  <div class="floating f3">🎂</div>
+  <div class="floating f4">✨</div>
+  <div class="floating f5">💙</div>
+  <div class="floating f6">🎉</div>
+
+  <div class="card">
+    <div class="doraemon-circle">🐱</div>
+    <h1>¡Feliz cumpleaños, Mariuxi!</h1>
+    <p class="subtitle">Hoy oficialmente se celebra a la más icónica del día jsjs</p>
+
+    <div class="message">
+      Hola Mariuxi,<br><br>
+
+      Hoy tocaba felicitarte sí o sí, porque ya es tu cumpleaños y claramente no podía dejar pasar la fecha así como si nada jsjs.<br><br>
+
+      De verdad espero que tengas un <span class="highlight">día súper bonito</span>, que la pases bien, que te den regalitos, comas rico, te tomes fotos lindas y que todo hoy te salga bonito.<br><br>
+
+      Aunque ya casi no nos veamos, te sigo teniendo cariño y te considero una muy buena amiga.  
+      Por eso quise dejarte este detalle, porque siempre voy a desearte cosas buenas y me alegra saber de ti.<br><br>
+
+      Espero que este nuevo año te traiga momentos lindos, gente buena alrededor, tranquilidad, muchas razones para reírte y también uno que otro milagro nivel gadget mágico para resolverte la vida cuando haga falta JAJA.<br><br>
+
+      En fin, Mariuxi, pásala lindo hoy.  
+      Disfruta bastante tu día, sonríe full y aprovecha que hoy tienes la excusa legal para brillar más de lo normal 🎂✨
+    </div>
+
+    <div class="mini-boxes">
+      <div class="box">🎁 Regalos decentes</div>
+      <div class="box">🍰 Pastel obligatorio</div>
+      <div class="box">💙 Buena vibra</div>
+      <div class="box">✨ Cero estrés hoy</div>
+    </div>
+
+    <button class="btn" onclick="mostrarMensaje()">Abrir sorpresa</button>
+    <div class="secret" id="secret">
+      Mensaje especial para Mariuxi:  
+      <strong>que nunca te falten motivos para sonreír</strong> y que este nuevo año venga con pura buena vibra 🎉
+    </div>
+
+    <div class="stamp">Hecho con buena vibra, color azul y una cantidad saludable de payasada 💙</div>
+
+    <div class="footer">
+      Feliz cumple, Mariuxi 😌
+    </div>
+  </div>
+
+  <script>
+    function mostrarMensaje() {
+      const secret = document.getElementById("secret");
+      secret.style.display = "block";
+    }
+  </script>
+</body>
+</html>
